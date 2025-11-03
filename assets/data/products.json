@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "p122",
+    "title": "Ergonomic Chair (Variant 2)",
+    "description": "Office chair with lumbar support",
+    "price": 24035,
+    "discountedPrice": 18988,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6198658/pexels-photo-6198658.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6198660/pexels-photo-6198660.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.691559882237464,
+    "reviewCount": 577,
+    "isAvailable": true
+  },
+  {
+    "id": "p135",
+    "title": "Wardrobe (Variant 3)",
+    "description": "Spacious wardrobe with mirror",
+    "price": 21234,
+    "discountedPrice": 18474,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1866145/pexels-photo-1866145.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.871093503153926,
+    "reviewCount": 1038,
+    "isAvailable": true
+  },
+  {
+    "id": "p113",
+    "title": "Food Processor (Variant 2)",
+    "description": "Versatile food processor with attachments",
+    "price": 19025,
+    "discountedPrice": 15410,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996084/pexels-photo-6996084.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996085/pexels-photo-6996085.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.670598708462564,
+    "reviewCount": 130,
+    "isAvailable": true
+  },
+  {
+    "id": "p61",
+    "title": "Leather Backpack",
+    "description": "Premium leather backpack with laptop compartment",
+    "price": 9177,
+    "discountedPrice": 8718,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1001996/pexels-photo-1001996.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1039518/pexels-photo-1039518.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.684970607856523,
+    "reviewCount": 702,
+    "isAvailable": true
+  },
+  {
+    "id": "p106",
+    "title": "Stand Mixer",
+    "description": "Professional stand mixer for baking",
+    "price": 16477,
+    "discountedPrice": 13676,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996157/pexels-photo-6996157.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996159/pexels-photo-6996159.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.392991200238397,
+    "reviewCount": 658,
+    "isAvailable": true
+  },
+  {
+    "id": "p38",
+    "title": "Sony 65\" Bravia XR (Variant 2)",
+    "description": "LED TV with cognitive processor XR",
+    "price": 198644,
+    "discountedPrice": 168847,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/5721869/pexels-photo-5721869.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/5721867/pexels-photo-5721867.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.566083298072673,
+    "reviewCount": 704,
+    "isAvailable": true
+  },
+  {
+    "id": "p134",
+    "title": "Wardrobe (Variant 2)",
+    "description": "Spacious wardrobe with mirror",
+    "price": 27945,
+    "discountedPrice": 24871,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6198658/pexels-photo-6198658.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6198660/pexels-photo-6198660.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.460461010376173,
+    "reviewCount": 895,
+    "isAvailable": true
+  },
+  {
+    "id": "p107",
+    "title": "Stand Mixer (Variant 2)",
+    "description": "Professional stand mixer for baking",
+    "price": 18826,
+    "discountedPrice": 16755,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996084/pexels-photo-6996084.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996085/pexels-photo-6996085.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.378158378991382,
+    "reviewCount": 370,
+    "isAvailable": true
+  },
+  {
+    "id": "p86",
+    "title": "Fitness Watch (Variant 2)",
+    "description": "Sports watch with GPS and heart rate monitoring",
+    "price": 6326,
+    "discountedPrice": 5314,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/9978722/pexels-photo-9978722.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.6232680748504436,
+    "reviewCount": 105,
+    "isAvailable": true
+  },
+  {
+    "id": "p31",
+    "title": "Samsung 65\" QLED TV",
+    "description": "Premium 4K Smart TV with Quantum HDR and Object Tracking Sound",
+    "price": 121863,
+    "discountedPrice": 98709,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6782571/pexels-photo-6782571.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6782581/pexels-photo-6782581.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.709893309477915,
+    "reviewCount": 337,
+    "isAvailable": true
+  },
+  {
+    "id": "p110",
+    "title": "Air Fryer (Variant 2)",
+    "description": "Digital air fryer with multiple cooking modes",
+    "price": 11200,
+    "discountedPrice": 8512,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996157/pexels-photo-6996157.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996159/pexels-photo-6996159.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.517575579390312,
+    "reviewCount": 428,
+    "isAvailable": true
+  },
+  {
+    "id": "p40",
+    "title": "TCL 75\" Mini-LED TV",
+    "description": "Mini-LED TV with Google TV and gaming features",
+    "price": 136639,
+    "discountedPrice": 128441,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6782571/pexels-photo-6782571.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6782581/pexels-photo-6782581.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.386253404235099,
+    "reviewCount": 805,
+    "isAvailable": true
+  },
+  {
+    "id": "p7",
+    "title": "Google Pixel 7 Pro",
+    "description": "Flagship phone with advanced AI features and exceptional camera",
+    "price": 180775,
+    "discountedPrice": 151851,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/13911479/pexels-photo-13911479.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/13911472/pexels-photo-13911472.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.271850823929987,
+    "reviewCount": 245,
+    "isAvailable": true
+  },
+  {
+    "id": "p129",
+    "title": "Dining Table Set (Variant 3)",
+    "description": "6-seater dining table with chairs",
+    "price": 11647,
+    "discountedPrice": 10599,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6198658/pexels-photo-6198658.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6198660/pexels-photo-6198660.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.512859353928813,
+    "reviewCount": 678,
+    "isAvailable": true
+  },
+  {
+    "id": "p112",
+    "title": "Food Processor",
+    "description": "Versatile food processor with attachments",
+    "price": 6656,
+    "discountedPrice": 5857,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996084/pexels-photo-6996084.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996085/pexels-photo-6996085.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.582288640753986,
+    "reviewCount": 689,
+    "isAvailable": true
+  },
+  {
+    "id": "p73",
+    "title": "Camera Bag",
+    "description": "Protective bag for camera gear",
+    "price": 6976,
+    "discountedPrice": 5930,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1546003/pexels-photo-1546003.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.279888971275423,
+    "reviewCount": 945,
+    "isAvailable": true
+  },
+  {
+    "id": "p77",
+    "title": "Smart Watch Pro (Variant 2)",
+    "description": "Advanced smartwatch with health monitoring",
+    "price": 26016,
+    "discountedPrice": 24715,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1697214/pexels-photo-1697214.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1697218/pexels-photo-1697218.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.1837084335358,
+    "reviewCount": 406,
+    "isAvailable": true
+  },
+  {
+    "id": "p65",
+    "title": "Travel Duffel Bag (Variant 2)",
+    "description": "Spacious duffel bag with shoe compartment",
+    "price": 18564,
+    "discountedPrice": 17079,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1001996/pexels-photo-1001996.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1039518/pexels-photo-1039518.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.286968571782464,
+    "reviewCount": 407,
+    "isAvailable": true
+  },
+  {
+    "id": "p123",
+    "title": "Ergonomic Chair (Variant 3)",
+    "description": "Office chair with lumbar support",
+    "price": 24202,
+    "discountedPrice": 20330,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6198654/pexels-photo-6198654.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6198656/pexels-photo-6198656.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.796164916239802,
+    "reviewCount": 613,
+    "isAvailable": true
+  },
+  {
+    "id": "p53",
+    "title": "Puma RS-X (Variant 2)",
+    "description": "Lifestyle sneakers with retro design",
+    "price": 22436,
+    "discountedPrice": 19968,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1598508/pexels-photo-1598508.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.397392073826897,
+    "reviewCount": 387,
+    "isAvailable": true
+  },
+  {
+    "id": "p115",
+    "title": "Smart Oven",
+    "description": "Convection oven with smart features",
+    "price": 29068,
+    "discountedPrice": 26743,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996157/pexels-photo-6996157.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996159/pexels-photo-6996159.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.931978542278693,
+    "reviewCount": 134,
+    "isAvailable": true
+  },
+  {
+    "id": "p128",
+    "title": "Dining Table Set (Variant 2)",
+    "description": "6-seater dining table with chairs",
+    "price": 28750,
+    "discountedPrice": 25300,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6198658/pexels-photo-6198658.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6198660/pexels-photo-6198660.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.384048980395521,
+    "reviewCount": 1072,
+    "isAvailable": true
+  },
+  {
+    "id": "p63",
+    "title": "Leather Backpack (Variant 3)",
+    "description": "Premium leather backpack with laptop compartment",
+    "price": 6789,
+    "discountedPrice": 5295,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1546003/pexels-photo-1546003.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.825023618702177,
+    "reviewCount": 969,
+    "isAvailable": true
+  },
+  {
+    "id": "p62",
+    "title": "Leather Backpack (Variant 2)",
+    "description": "Premium leather backpack with laptop compartment",
+    "price": 21444,
+    "discountedPrice": 17799,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1001996/pexels-photo-1001996.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1039518/pexels-photo-1039518.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.993234739908327,
+    "reviewCount": 401,
+    "isAvailable": true
+  },
+  {
+    "id": "p85",
+    "title": "Fitness Watch",
+    "description": "Sports watch with GPS and heart rate monitoring",
+    "price": 23317,
+    "discountedPrice": 18654,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1697214/pexels-photo-1697214.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1697218/pexels-photo-1697218.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.164359959896565,
+    "reviewCount": 292,
+    "isAvailable": true
+  },
+  {
+    "id": "p45",
+    "title": "Hisense 65\" ULED TV (Variant 3)",
+    "description": "ULED TV with quantum dot technology",
+    "price": 83135,
+    "discountedPrice": 78147,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6782571/pexels-photo-6782571.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6782581/pexels-photo-6782581.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.647866893424972,
+    "reviewCount": 959,
+    "isAvailable": true
+  },
+  {
+    "id": "p24",
+    "title": "Lenovo ThinkPad X1 Carbon (Variant 3)",
+    "description": "Business laptop with exceptional build quality",
+    "price": 54530,
+    "discountedPrice": 44169,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2528118/pexels-photo-2528118.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2047905/pexels-photo-2047905.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.046806765116256,
+    "reviewCount": 549,
+    "isAvailable": true
+  },
+  {
+    "id": "p79",
+    "title": "Chronograph Watch",
+    "description": "Premium analog watch with chronograph",
+    "price": 5459,
+    "discountedPrice": 4913,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/9978722/pexels-photo-9978722.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.194720269923777,
+    "reviewCount": 703,
+    "isAvailable": true
+  },
+  {
+    "id": "p92",
+    "title": "Smart Coffee Maker (Variant 2)",
+    "description": "WiFi-enabled coffee maker with mobile app control",
+    "price": 28431,
+    "discountedPrice": 21608,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6400630/pexels-photo-6400630.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6400631/pexels-photo-6400631.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.861434166824932,
+    "reviewCount": 680,
+    "isAvailable": true
+  },
+  {
+    "id": "p52",
+    "title": "Puma RS-X",
+    "description": "Lifestyle sneakers with retro design",
+    "price": 9824,
+    "discountedPrice": 8842,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1598508/pexels-photo-1598508.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.38719871530176,
+    "reviewCount": 522,
+    "isAvailable": true
+  },
+  {
+    "id": "p44",
+    "title": "Hisense 65\" ULED TV (Variant 2)",
+    "description": "ULED TV with quantum dot technology",
+    "price": 176804,
+    "discountedPrice": 166196,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6976094/pexels-photo-6976094.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/4009402/pexels-photo-4009402.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.493710116825569,
+    "reviewCount": 1097,
+    "isAvailable": true
+  },
+  {
+    "id": "p42",
+    "title": "TCL 75\" Mini-LED TV (Variant 3)",
+    "description": "Mini-LED TV with Google TV and gaming features",
+    "price": 152512,
+    "discountedPrice": 120484,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/5721869/pexels-photo-5721869.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/5721867/pexels-photo-5721867.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.801662940404453,
+    "reviewCount": 735,
+    "isAvailable": true
+  },
+  {
+    "id": "p67",
+    "title": "Messenger Bag",
+    "description": "Professional messenger bag for daily commute",
+    "price": 6693,
+    "discountedPrice": 6224,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1001996/pexels-photo-1001996.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1039518/pexels-photo-1039518.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.7369286669438715,
+    "reviewCount": 639,
+    "isAvailable": true
+  },
+  {
+    "id": "p46",
+    "title": "Nike Air Max",
+    "description": "Comfortable running shoes with responsive cushioning",
+    "price": 5274,
+    "discountedPrice": 4641,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1464625/pexels-photo-1464625.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1464624/pexels-photo-1464624.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.82528959551917,
+    "reviewCount": 112,
+    "isAvailable": true
+  },
+  {
+    "id": "p90",
+    "title": "Luxury Watch (Variant 3)",
+    "description": "Swiss-made automatic luxury timepiece",
+    "price": 12446,
+    "discountedPrice": 11699,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/9978681/pexels-photo-9978681.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/9978677/pexels-photo-9978677.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.4118517824624615,
+    "reviewCount": 1085,
+    "isAvailable": true
+  },
+  {
+    "id": "p47",
+    "title": "Nike Air Max (Variant 2)",
+    "description": "Comfortable running shoes with responsive cushioning",
+    "price": 21597,
+    "discountedPrice": 16630,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2529157/pexels-photo-2529157.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2529146/pexels-photo-2529146.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.484071273393427,
+    "reviewCount": 217,
+    "isAvailable": true
+  },
+  {
+    "id": "p19",
+    "title": "Dell XPS 15",
+    "description": "Premium Windows laptop with 4K OLED display",
+    "price": 198360,
+    "discountedPrice": 158688,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2528118/pexels-photo-2528118.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2047905/pexels-photo-2047905.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.011610904104202,
+    "reviewCount": 576,
+    "isAvailable": true
+  },
+  {
+    "id": "p120",
+    "title": "Blender (Variant 3)",
+    "description": "High-performance blender for smoothies",
+    "price": 11864,
+    "discountedPrice": 9135,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996157/pexels-photo-6996157.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996159/pexels-photo-6996159.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.305578457767655,
+    "reviewCount": 214,
+    "isAvailable": true
+  },
+  {
+    "id": "p68",
+    "title": "Messenger Bag (Variant 2)",
+    "description": "Professional messenger bag for daily commute",
+    "price": 9224,
+    "discountedPrice": 7010,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1546003/pexels-photo-1546003.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.073687478989223,
+    "reviewCount": 1035,
+    "isAvailable": true
+  },
+  {
+    "id": "p78",
+    "title": "Smart Watch Pro (Variant 3)",
+    "description": "Advanced smartwatch with health monitoring",
+    "price": 17960,
+    "discountedPrice": 14188,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/9978681/pexels-photo-9978681.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/9978677/pexels-photo-9978677.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.473091171382482,
+    "reviewCount": 713,
+    "isAvailable": true
+  },
+  {
+    "id": "p125",
+    "title": "Sofa Set (Variant 2)",
+    "description": "Modern 3-seater sofa with ottoman",
+    "price": 27876,
+    "discountedPrice": 25088,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6198658/pexels-photo-6198658.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6198660/pexels-photo-6198660.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.822448966191115,
+    "reviewCount": 974,
+    "isAvailable": true
+  },
+  {
+    "id": "p58",
+    "title": "ASICS Gel-Nimbus",
+    "description": "Long-distance running shoes with GEL cushioning",
+    "price": 20944,
+    "discountedPrice": 19059,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2529157/pexels-photo-2529157.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2529146/pexels-photo-2529146.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.857300618442714,
+    "reviewCount": 265,
+    "isAvailable": true
+  },
+  {
+    "id": "p109",
+    "title": "Air Fryer",
+    "description": "Digital air fryer with multiple cooking modes",
+    "price": 6098,
+    "discountedPrice": 4756,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996084/pexels-photo-6996084.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996085/pexels-photo-6996085.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.221829230203807,
+    "reviewCount": 801,
+    "isAvailable": true
+  },
+  {
+    "id": "p76",
+    "title": "Smart Watch Pro",
+    "description": "Advanced smartwatch with health monitoring",
+    "price": 7235,
+    "discountedPrice": 6584,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/9978722/pexels-photo-9978722.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.067558267220546,
+    "reviewCount": 273,
+    "isAvailable": true
+  },
+  {
+    "id": "p117",
+    "title": "Smart Oven (Variant 3)",
+    "description": "Convection oven with smart features",
+    "price": 13060,
+    "discountedPrice": 11623,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996228/pexels-photo-6996228.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996229/pexels-photo-6996229.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.333704636141942,
+    "reviewCount": 877,
+    "isAvailable": true
+  },
+  {
+    "id": "p118",
+    "title": "Blender",
+    "description": "High-performance blender for smoothies",
+    "price": 23200,
+    "discountedPrice": 17864,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996228/pexels-photo-6996228.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996229/pexels-photo-6996229.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.929649856082508,
+    "reviewCount": 860,
+    "isAvailable": true
+  },
+  {
+    "id": "p64",
+    "title": "Travel Duffel Bag",
+    "description": "Spacious duffel bag with shoe compartment",
+    "price": 28508,
+    "discountedPrice": 25942,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1546003/pexels-photo-1546003.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.2925605683964365,
+    "reviewCount": 251,
+    "isAvailable": true
+  },
+  {
+    "id": "p74",
+    "title": "Camera Bag (Variant 2)",
+    "description": "Protective bag for camera gear",
+    "price": 14285,
+    "discountedPrice": 12285,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/934673/pexels-photo-934673.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.988849366374535,
+    "reviewCount": 121,
+    "isAvailable": true
+  },
+  {
+    "id": "p12",
+    "title": "OnePlus 11 (Variant 3)",
+    "description": "5G smartphone with Hasselblad camera system",
+    "price": 127711,
+    "discountedPrice": 109831,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/13911479/pexels-photo-13911479.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/13911472/pexels-photo-13911472.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.733272522067015,
+    "reviewCount": 360,
+    "isAvailable": true
+  },
+  {
+    "id": "p6",
+    "title": "Samsung Galaxy S23 Ultra (Variant 3)",
+    "description": "Premium Android smartphone with S Pen and 200MP camera",
+    "price": 84026,
+    "discountedPrice": 76464,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/13911479/pexels-photo-13911479.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/13911472/pexels-photo-13911472.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.011595422707168,
+    "reviewCount": 232,
+    "isAvailable": true
+  },
+  {
+    "id": "p51",
+    "title": "Adidas Ultraboost (Variant 3)",
+    "description": "Premium running shoes with Boost technology",
+    "price": 8155,
+    "discountedPrice": 6687,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2529157/pexels-photo-2529157.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2529146/pexels-photo-2529146.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.642440566013644,
+    "reviewCount": 1046,
+    "isAvailable": true
+  },
+  {
+    "id": "p11",
+    "title": "OnePlus 11 (Variant 2)",
+    "description": "5G smartphone with Hasselblad camera system",
+    "price": 168185,
+    "discountedPrice": 154730,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/15775048/pexels-photo-15775048.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/16116010/pexels-photo-16116010.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.531174681500872,
+    "reviewCount": 613,
+    "isAvailable": true
+  },
+  {
+    "id": "p3",
+    "title": "iPhone 14 Pro (Variant 3)",
+    "description": "Latest iPhone with A16 chip, ProMotion display, and advanced camera system",
+    "price": 108839,
+    "discountedPrice": 94690,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/13911479/pexels-photo-13911479.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/13911472/pexels-photo-13911472.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.713220755242462,
+    "reviewCount": 742,
+    "isAvailable": true
+  },
+  {
+    "id": "p26",
+    "title": "ASUS ROG Zephyrus (Variant 2)",
+    "description": "Gaming laptop with RTX 4090 and high refresh rate display",
+    "price": 79437,
+    "discountedPrice": 62755,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2528118/pexels-photo-2528118.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2047905/pexels-photo-2047905.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.336266704867949,
+    "reviewCount": 580,
+    "isAvailable": true
+  },
+  {
+    "id": "p36",
+    "title": "LG 77\" OLED TV (Variant 3)",
+    "description": "OLED TV with perfect blacks and infinite contrast",
+    "price": 144767,
+    "discountedPrice": 134633,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6976094/pexels-photo-6976094.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/4009402/pexels-photo-4009402.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.92307332355528,
+    "reviewCount": 768,
+    "isAvailable": true
+  },
+  {
+    "id": "p91",
+    "title": "Smart Coffee Maker",
+    "description": "WiFi-enabled coffee maker with mobile app control",
+    "price": 10183,
+    "discountedPrice": 8248,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6400721/pexels-photo-6400721.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/7658164/pexels-photo-7658164.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.098273475501638,
+    "reviewCount": 798,
+    "isAvailable": true
+  },
+  {
+    "id": "p101",
+    "title": "Cold Brew Coffee Maker (Variant 2)",
+    "description": "Specialty coffee maker for cold brew",
+    "price": 8885,
+    "discountedPrice": 7019,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2608515/pexels-photo-2608515.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2608517/pexels-photo-2608517.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.56989525188383,
+    "reviewCount": 182,
+    "isAvailable": true
+  },
+  {
+    "id": "p84",
+    "title": "Dive Watch (Variant 3)",
+    "description": "Professional dive watch with 300m water resistance",
+    "price": 28363,
+    "discountedPrice": 26378,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/9978722/pexels-photo-9978722.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.71471658306289,
+    "reviewCount": 892,
+    "isAvailable": true
+  },
+  {
+    "id": "p32",
+    "title": "Samsung 65\" QLED TV (Variant 2)",
+    "description": "Premium 4K Smart TV with Quantum HDR and Object Tracking Sound",
+    "price": 66428,
+    "discountedPrice": 51150,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6782571/pexels-photo-6782571.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6782581/pexels-photo-6782581.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.430858863662629,
+    "reviewCount": 1005,
+    "isAvailable": true
+  },
+  {
+    "id": "p100",
+    "title": "Cold Brew Coffee Maker",
+    "description": "Specialty coffee maker for cold brew",
+    "price": 21198,
+    "discountedPrice": 19078,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6400630/pexels-photo-6400630.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6400631/pexels-photo-6400631.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.132697163846025,
+    "reviewCount": 1079,
+    "isAvailable": true
+  },
+  {
+    "id": "p72",
+    "title": "Hiking Backpack (Variant 3)",
+    "description": "Durable backpack for outdoor adventures",
+    "price": 23996,
+    "discountedPrice": 19677,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1001996/pexels-photo-1001996.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1039518/pexels-photo-1039518.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.609027491257828,
+    "reviewCount": 767,
+    "isAvailable": true
+  },
+  {
+    "id": "p15",
+    "title": "Xiaomi 13 Pro (Variant 3)",
+    "description": "Premium phone with Leica optics and Snapdragon 8 Gen 2",
+    "price": 155500,
+    "discountedPrice": 118180,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/15775048/pexels-photo-15775048.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/16116010/pexels-photo-16116010.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.013312678539856,
+    "reviewCount": 212,
+    "isAvailable": true
+  },
+  {
+    "id": "p114",
+    "title": "Food Processor (Variant 3)",
+    "description": "Versatile food processor with attachments",
+    "price": 10469,
+    "discountedPrice": 9422,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996228/pexels-photo-6996228.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996229/pexels-photo-6996229.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.275284282433736,
+    "reviewCount": 279,
+    "isAvailable": true
+  },
+  {
+    "id": "p121",
+    "title": "Ergonomic Chair",
+    "description": "Office chair with lumbar support",
+    "price": 16349,
+    "discountedPrice": 12916,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1866145/pexels-photo-1866145.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.224319097170624,
+    "reviewCount": 496,
+    "isAvailable": true
+  },
+  {
+    "id": "p16",
+    "title": "MacBook Pro 16\"",
+    "description": "Powerful laptop with M2 chip, stunning Retina display, and all-day battery life",
+    "price": 98911,
+    "discountedPrice": 92976,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/303383/pexels-photo-303383.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/5474294/pexels-photo-5474294.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.559840981673092,
+    "reviewCount": 242,
+    "isAvailable": true
+  },
+  {
+    "id": "p108",
+    "title": "Stand Mixer (Variant 3)",
+    "description": "Professional stand mixer for baking",
+    "price": 14381,
+    "discountedPrice": 13518,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996084/pexels-photo-6996084.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996085/pexels-photo-6996085.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.364940095695155,
+    "reviewCount": 635,
+    "isAvailable": true
+  },
+  {
+    "id": "p5",
+    "title": "Samsung Galaxy S23 Ultra (Variant 2)",
+    "description": "Premium Android smartphone with S Pen and 200MP camera",
+    "price": 51528,
+    "discountedPrice": 47921,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/15775048/pexels-photo-15775048.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/16116010/pexels-photo-16116010.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.416745951784457,
+    "reviewCount": 164,
+    "isAvailable": true
+  },
+  {
+    "id": "p34",
+    "title": "LG 77\" OLED TV",
+    "description": "OLED TV with perfect blacks and infinite contrast",
+    "price": 149175,
+    "discountedPrice": 114865,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6782571/pexels-photo-6782571.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6782581/pexels-photo-6782581.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.930908794322901,
+    "reviewCount": 866,
+    "isAvailable": true
+  },
+  {
+    "id": "p80",
+    "title": "Chronograph Watch (Variant 2)",
+    "description": "Premium analog watch with chronograph",
+    "price": 24723,
+    "discountedPrice": 19284,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/9978722/pexels-photo-9978722.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.7291593918171735,
+    "reviewCount": 312,
+    "isAvailable": true
+  },
+  {
+    "id": "p28",
+    "title": "HP Spectre x360",
+    "description": "Convertible laptop with OLED display and pen support",
+    "price": 183785,
+    "discountedPrice": 159893,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1229861/pexels-photo-1229861.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3815750/pexels-photo-3815750.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.885069455170471,
+    "reviewCount": 225,
+    "isAvailable": true
+  },
+  {
+    "id": "p124",
+    "title": "Sofa Set",
+    "description": "Modern 3-seater sofa with ottoman",
+    "price": 17958,
+    "discountedPrice": 14366,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1866145/pexels-photo-1866145.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.8316051427600755,
+    "reviewCount": 293,
+    "isAvailable": true
+  },
+  {
+    "id": "p75",
+    "title": "Camera Bag (Variant 3)",
+    "description": "Protective bag for camera gear",
+    "price": 11107,
+    "discountedPrice": 9885,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1546003/pexels-photo-1546003.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.396950014453333,
+    "reviewCount": 787,
+    "isAvailable": true
+  },
+  {
+    "id": "p133",
+    "title": "Wardrobe",
+    "description": "Spacious wardrobe with mirror",
+    "price": 27198,
+    "discountedPrice": 25294,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1866145/pexels-photo-1866145.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.496086766975986,
+    "reviewCount": 212,
+    "isAvailable": true
+  },
+  {
+    "id": "p20",
+    "title": "Dell XPS 15 (Variant 2)",
+    "description": "Premium Windows laptop with 4K OLED display",
+    "price": 182770,
+    "discountedPrice": 151699,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1229861/pexels-photo-1229861.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3815750/pexels-photo-3815750.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.077981035863359,
+    "reviewCount": 583,
+    "isAvailable": true
+  },
+  {
+    "id": "p22",
+    "title": "Lenovo ThinkPad X1 Carbon",
+    "description": "Business laptop with exceptional build quality",
+    "price": 110984,
+    "discountedPrice": 100995,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1229861/pexels-photo-1229861.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3815750/pexels-photo-3815750.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.01713069613466,
+    "reviewCount": 607,
+    "isAvailable": true
+  },
+  {
+    "id": "p111",
+    "title": "Air Fryer (Variant 3)",
+    "description": "Digital air fryer with multiple cooking modes",
+    "price": 11388,
+    "discountedPrice": 9452,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996084/pexels-photo-6996084.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996085/pexels-photo-6996085.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.241960237081056,
+    "reviewCount": 370,
+    "isAvailable": true
+  },
+  {
+    "id": "p93",
+    "title": "Smart Coffee Maker (Variant 3)",
+    "description": "WiFi-enabled coffee maker with mobile app control",
+    "price": 19962,
+    "discountedPrice": 16768,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6400630/pexels-photo-6400630.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6400631/pexels-photo-6400631.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.865853708459233,
+    "reviewCount": 866,
+    "isAvailable": true
+  },
+  {
+    "id": "p88",
+    "title": "Luxury Watch",
+    "description": "Swiss-made automatic luxury timepiece",
+    "price": 11472,
+    "discountedPrice": 8948,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/9978722/pexels-photo-9978722.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.552923439541299,
+    "reviewCount": 780,
+    "isAvailable": true
+  },
+  {
+    "id": "p29",
+    "title": "HP Spectre x360 (Variant 2)",
+    "description": "Convertible laptop with OLED display and pen support",
+    "price": 142608,
+    "discountedPrice": 115512,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/303383/pexels-photo-303383.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/5474294/pexels-photo-5474294.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.455201989175052,
+    "reviewCount": 919,
+    "isAvailable": true
+  },
+  {
+    "id": "p97",
+    "title": "Pour Over Coffee Maker",
+    "description": "Manual coffee maker for perfect brew",
+    "price": 29974,
+    "discountedPrice": 26077,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2608515/pexels-photo-2608515.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2608517/pexels-photo-2608517.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.153374057831519,
+    "reviewCount": 566,
+    "isAvailable": true
+  },
+  {
+    "id": "p70",
+    "title": "Hiking Backpack",
+    "description": "Durable backpack for outdoor adventures",
+    "price": 19296,
+    "discountedPrice": 14665,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/934673/pexels-photo-934673.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.7516122408804815,
+    "reviewCount": 174,
+    "isAvailable": true
+  },
+  {
+    "id": "p10",
+    "title": "OnePlus 11",
+    "description": "5G smartphone with Hasselblad camera system",
+    "price": 115213,
+    "discountedPrice": 102540,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/15775048/pexels-photo-15775048.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/16116010/pexels-photo-16116010.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.008585500742779,
+    "reviewCount": 167,
+    "isAvailable": true
+  },
+  {
+    "id": "p81",
+    "title": "Chronograph Watch (Variant 3)",
+    "description": "Premium analog watch with chronograph",
+    "price": 21301,
+    "discountedPrice": 19810,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/9978722/pexels-photo-9978722.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.079222444496117,
+    "reviewCount": 474,
+    "isAvailable": true
+  },
+  {
+    "id": "p82",
+    "title": "Dive Watch",
+    "description": "Professional dive watch with 300m water resistance",
+    "price": 24586,
+    "discountedPrice": 21144,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/9978722/pexels-photo-9978722.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.767751305308708,
+    "reviewCount": 157,
+    "isAvailable": true
+  },
+  {
+    "id": "p13",
+    "title": "Xiaomi 13 Pro",
+    "description": "Premium phone with Leica optics and Snapdragon 8 Gen 2",
+    "price": 94477,
+    "discountedPrice": 72747,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/13911479/pexels-photo-13911479.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/13911472/pexels-photo-13911472.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.612867228514445,
+    "reviewCount": 268,
+    "isAvailable": true
+  },
+  {
+    "id": "p27",
+    "title": "ASUS ROG Zephyrus (Variant 3)",
+    "description": "Gaming laptop with RTX 4090 and high refresh rate display",
+    "price": 167669,
+    "discountedPrice": 159286,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2528118/pexels-photo-2528118.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2047905/pexels-photo-2047905.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.963564781303323,
+    "reviewCount": 262,
+    "isAvailable": true
+  },
+  {
+    "id": "p43",
+    "title": "Hisense 65\" ULED TV",
+    "description": "ULED TV with quantum dot technology",
+    "price": 150549,
+    "discountedPrice": 123450,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6976094/pexels-photo-6976094.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/4009402/pexels-photo-4009402.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.092163996181718,
+    "reviewCount": 341,
+    "isAvailable": true
+  },
+  {
+    "id": "p127",
+    "title": "Dining Table Set",
+    "description": "6-seater dining table with chairs",
+    "price": 14393,
+    "discountedPrice": 11227,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1866145/pexels-photo-1866145.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.296296031163218,
+    "reviewCount": 428,
+    "isAvailable": true
+  },
+  {
+    "id": "p39",
+    "title": "Sony 65\" Bravia XR (Variant 3)",
+    "description": "LED TV with cognitive processor XR",
+    "price": 135435,
+    "discountedPrice": 108348,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/5721869/pexels-photo-5721869.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/5721867/pexels-photo-5721867.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.178522560540442,
+    "reviewCount": 548,
+    "isAvailable": true
+  },
+  {
+    "id": "p9",
+    "title": "Google Pixel 7 Pro (Variant 3)",
+    "description": "Flagship phone with advanced AI features and exceptional camera",
+    "price": 140649,
+    "discountedPrice": 106893,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/13911325/pexels-photo-13911325.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/13911544/pexels-photo-13911544.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.58162144772559,
+    "reviewCount": 665,
+    "isAvailable": true
+  },
+  {
+    "id": "p66",
+    "title": "Travel Duffel Bag (Variant 3)",
+    "description": "Spacious duffel bag with shoe compartment",
+    "price": 9259,
+    "discountedPrice": 8055,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/934673/pexels-photo-934673.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.785828286030396,
+    "reviewCount": 276,
+    "isAvailable": true
+  },
+  {
+    "id": "p25",
+    "title": "ASUS ROG Zephyrus",
+    "description": "Gaming laptop with RTX 4090 and high refresh rate display",
+    "price": 69363,
+    "discountedPrice": 59652,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1229861/pexels-photo-1229861.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3815750/pexels-photo-3815750.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.238906721518628,
+    "reviewCount": 277,
+    "isAvailable": true
+  },
+  {
+    "id": "p59",
+    "title": "ASICS Gel-Nimbus (Variant 2)",
+    "description": "Long-distance running shoes with GEL cushioning",
+    "price": 24939,
+    "discountedPrice": 22445,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1598508/pexels-photo-1598508.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.2197721336854315,
+    "reviewCount": 138,
+    "isAvailable": true
+  },
+  {
+    "id": "p87",
+    "title": "Fitness Watch (Variant 3)",
+    "description": "Sports watch with GPS and heart rate monitoring",
+    "price": 9954,
+    "discountedPrice": 9456,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/9978722/pexels-photo-9978722.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.061063454514765,
+    "reviewCount": 423,
+    "isAvailable": true
+  },
+  {
+    "id": "p41",
+    "title": "TCL 75\" Mini-LED TV (Variant 2)",
+    "description": "Mini-LED TV with Google TV and gaming features",
+    "price": 193734,
+    "discountedPrice": 162737,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6976094/pexels-photo-6976094.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/4009402/pexels-photo-4009402.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.61084761316947,
+    "reviewCount": 479,
+    "isAvailable": true
+  },
+  {
+    "id": "p54",
+    "title": "Puma RS-X (Variant 3)",
+    "description": "Lifestyle sneakers with retro design",
+    "price": 17894,
+    "discountedPrice": 15568,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1464625/pexels-photo-1464625.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1464624/pexels-photo-1464624.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.508604617456966,
+    "reviewCount": 629,
+    "isAvailable": true
+  },
+  {
+    "id": "p102",
+    "title": "Cold Brew Coffee Maker (Variant 3)",
+    "description": "Specialty coffee maker for cold brew",
+    "price": 24268,
+    "discountedPrice": 22084,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6400630/pexels-photo-6400630.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6400631/pexels-photo-6400631.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.91020559186656,
+    "reviewCount": 993,
+    "isAvailable": true
+  },
+  {
+    "id": "p83",
+    "title": "Dive Watch (Variant 2)",
+    "description": "Professional dive watch with 300m water resistance",
+    "price": 14435,
+    "discountedPrice": 12270,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/9978681/pexels-photo-9978681.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/9978677/pexels-photo-9978677.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.067270557813099,
+    "reviewCount": 108,
+    "isAvailable": true
+  },
+  {
+    "id": "p4",
+    "title": "Samsung Galaxy S23 Ultra",
+    "description": "Premium Android smartphone with S Pen and 200MP camera",
+    "price": 79027,
+    "discountedPrice": 75076,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/13911479/pexels-photo-13911479.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/13911472/pexels-photo-13911472.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.960456427344662,
+    "reviewCount": 941,
+    "isAvailable": true
+  },
+  {
+    "id": "p103",
+    "title": "Coffee Pod Machine",
+    "description": "Pod-based coffee maker for convenience",
+    "price": 8705,
+    "discountedPrice": 8270,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2608515/pexels-photo-2608515.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2608517/pexels-photo-2608517.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.922008128302057,
+    "reviewCount": 999,
+    "isAvailable": true
+  },
+  {
+    "id": "p130",
+    "title": "Bed Frame",
+    "description": "Queen size bed frame with storage",
+    "price": 26658,
+    "discountedPrice": 22659,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1866145/pexels-photo-1866145.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.962786443589318,
+    "reviewCount": 486,
+    "isAvailable": true
+  },
+  {
+    "id": "p21",
+    "title": "Dell XPS 15 (Variant 3)",
+    "description": "Premium Windows laptop with 4K OLED display",
+    "price": 72556,
+    "discountedPrice": 65300,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2528118/pexels-photo-2528118.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2047905/pexels-photo-2047905.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.641763256598766,
+    "reviewCount": 876,
+    "isAvailable": true
+  },
+  {
+    "id": "p94",
+    "title": "Espresso Machine",
+    "description": "Professional espresso machine with milk frother",
+    "price": 12779,
+    "discountedPrice": 9712,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2608515/pexels-photo-2608515.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2608517/pexels-photo-2608517.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.400612208580242,
+    "reviewCount": 412,
+    "isAvailable": true
+  },
+  {
+    "id": "p69",
+    "title": "Messenger Bag (Variant 3)",
+    "description": "Professional messenger bag for daily commute",
+    "price": 11351,
+    "discountedPrice": 10216,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1001996/pexels-photo-1001996.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1039518/pexels-photo-1039518.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.7730978651199365,
+    "reviewCount": 643,
+    "isAvailable": true
+  },
+  {
+    "id": "p95",
+    "title": "Espresso Machine (Variant 2)",
+    "description": "Professional espresso machine with milk frother",
+    "price": 14157,
+    "discountedPrice": 12317,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6400630/pexels-photo-6400630.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6400631/pexels-photo-6400631.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.220473807533393,
+    "reviewCount": 458,
+    "isAvailable": true
+  },
+  {
+    "id": "p71",
+    "title": "Hiking Backpack (Variant 2)",
+    "description": "Durable backpack for outdoor adventures",
+    "price": 11366,
+    "discountedPrice": 10002,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1546003/pexels-photo-1546003.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.888970228055009,
+    "reviewCount": 973,
+    "isAvailable": true
+  },
+  {
+    "id": "p57",
+    "title": "New Balance 990v5 (Variant 3)",
+    "description": "Classic sneakers made in USA",
+    "price": 7303,
+    "discountedPrice": 6354,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1464625/pexels-photo-1464625.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1464624/pexels-photo-1464624.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.542508127742483,
+    "reviewCount": 530,
+    "isAvailable": true
+  },
+  {
+    "id": "p98",
+    "title": "Pour Over Coffee Maker (Variant 2)",
+    "description": "Manual coffee maker for perfect brew",
+    "price": 17151,
+    "discountedPrice": 13721,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6400630/pexels-photo-6400630.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6400631/pexels-photo-6400631.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.991071426752228,
+    "reviewCount": 969,
+    "isAvailable": true
+  },
+  {
+    "id": "p89",
+    "title": "Luxury Watch (Variant 2)",
+    "description": "Swiss-made automatic luxury timepiece",
+    "price": 19991,
+    "discountedPrice": 18592,
+    "category": "Fashion",
+    "subcategory": "Watches",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1697214/pexels-photo-1697214.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1697218/pexels-photo-1697218.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.05043853358906,
+    "reviewCount": 546,
+    "isAvailable": true
+  },
+  {
+    "id": "p119",
+    "title": "Blender (Variant 2)",
+    "description": "High-performance blender for smoothies",
+    "price": 7162,
+    "discountedPrice": 5586,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996084/pexels-photo-6996084.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996085/pexels-photo-6996085.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.760217660332676,
+    "reviewCount": 202,
+    "isAvailable": true
+  },
+  {
+    "id": "p8",
+    "title": "Google Pixel 7 Pro (Variant 2)",
+    "description": "Flagship phone with advanced AI features and exceptional camera",
+    "price": 114953,
+    "discountedPrice": 89663,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/13911479/pexels-photo-13911479.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/13911472/pexels-photo-13911472.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.671259613529691,
+    "reviewCount": 1093,
+    "isAvailable": true
+  },
+  {
+    "id": "p126",
+    "title": "Sofa Set (Variant 3)",
+    "description": "Modern 3-seater sofa with ottoman",
+    "price": 7960,
+    "discountedPrice": 6288,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6198658/pexels-photo-6198658.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6198660/pexels-photo-6198660.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.573462386985534,
+    "reviewCount": 129,
+    "isAvailable": true
+  },
+  {
+    "id": "p14",
+    "title": "Xiaomi 13 Pro (Variant 2)",
+    "description": "Premium phone with Leica optics and Snapdragon 8 Gen 2",
+    "price": 50119,
+    "discountedPrice": 42100,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/13911325/pexels-photo-13911325.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/13911544/pexels-photo-13911544.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.6766807097006335,
+    "reviewCount": 339,
+    "isAvailable": true
+  },
+  {
+    "id": "p17",
+    "title": "MacBook Pro 16\" (Variant 2)",
+    "description": "Powerful laptop with M2 chip, stunning Retina display, and all-day battery life",
+    "price": 193106,
+    "discountedPrice": 150623,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2528118/pexels-photo-2528118.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2047905/pexels-photo-2047905.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.22544236001507,
+    "reviewCount": 878,
+    "isAvailable": true
+  },
+  {
+    "id": "p60",
+    "title": "ASICS Gel-Nimbus (Variant 3)",
+    "description": "Long-distance running shoes with GEL cushioning",
+    "price": 21518,
+    "discountedPrice": 16999,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1464625/pexels-photo-1464625.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1464624/pexels-photo-1464624.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.173074132066893,
+    "reviewCount": 339,
+    "isAvailable": true
+  },
+  {
+    "id": "p23",
+    "title": "Lenovo ThinkPad X1 Carbon (Variant 2)",
+    "description": "Business laptop with exceptional build quality",
+    "price": 191063,
+    "discountedPrice": 173867,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2528118/pexels-photo-2528118.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2047905/pexels-photo-2047905.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.085610470736876,
+    "reviewCount": 797,
+    "isAvailable": true
+  },
+  {
+    "id": "p2",
+    "title": "iPhone 14 Pro (Variant 2)",
+    "description": "Latest iPhone with A16 chip, ProMotion display, and advanced camera system",
+    "price": 68264,
+    "discountedPrice": 64851,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/13911479/pexels-photo-13911479.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/13911472/pexels-photo-13911472.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.418045271342029,
+    "reviewCount": 290,
+    "isAvailable": true
+  },
+  {
+    "id": "p104",
+    "title": "Coffee Pod Machine (Variant 2)",
+    "description": "Pod-based coffee maker for convenience",
+    "price": 27004,
+    "discountedPrice": 22143,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2608515/pexels-photo-2608515.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2608517/pexels-photo-2608517.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.949266797959594,
+    "reviewCount": 342,
+    "isAvailable": true
+  },
+  {
+    "id": "p132",
+    "title": "Bed Frame (Variant 3)",
+    "description": "Queen size bed frame with storage",
+    "price": 29146,
+    "discountedPrice": 22151,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6198654/pexels-photo-6198654.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6198656/pexels-photo-6198656.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.018174724295439,
+    "reviewCount": 301,
+    "isAvailable": true
+  },
+  {
+    "id": "p48",
+    "title": "Nike Air Max (Variant 3)",
+    "description": "Comfortable running shoes with responsive cushioning",
+    "price": 15531,
+    "discountedPrice": 13512,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1598508/pexels-photo-1598508.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.814949132018618,
+    "reviewCount": 789,
+    "isAvailable": true
+  },
+  {
+    "id": "p35",
+    "title": "LG 77\" OLED TV (Variant 2)",
+    "description": "OLED TV with perfect blacks and infinite contrast",
+    "price": 121404,
+    "discountedPrice": 94695,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/5721869/pexels-photo-5721869.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/5721867/pexels-photo-5721867.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.343770316145818,
+    "reviewCount": 761,
+    "isAvailable": true
+  },
+  {
+    "id": "p33",
+    "title": "Samsung 65\" QLED TV (Variant 3)",
+    "description": "Premium 4K Smart TV with Quantum HDR and Object Tracking Sound",
+    "price": 156488,
+    "discountedPrice": 128320,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6976094/pexels-photo-6976094.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/4009402/pexels-photo-4009402.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.752275926446694,
+    "reviewCount": 264,
+    "isAvailable": true
+  },
+  {
+    "id": "p99",
+    "title": "Pour Over Coffee Maker (Variant 3)",
+    "description": "Manual coffee maker for perfect brew",
+    "price": 12684,
+    "discountedPrice": 10655,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2608515/pexels-photo-2608515.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2608517/pexels-photo-2608517.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.084132471525943,
+    "reviewCount": 896,
+    "isAvailable": true
+  },
+  {
+    "id": "p18",
+    "title": "MacBook Pro 16\" (Variant 3)",
+    "description": "Powerful laptop with M2 chip, stunning Retina display, and all-day battery life",
+    "price": 127353,
+    "discountedPrice": 99335,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2528118/pexels-photo-2528118.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2047905/pexels-photo-2047905.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.228644331694104,
+    "reviewCount": 975,
+    "isAvailable": true
+  },
+  {
+    "id": "p55",
+    "title": "New Balance 990v5",
+    "description": "Classic sneakers made in USA",
+    "price": 21124,
+    "discountedPrice": 17744,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2529157/pexels-photo-2529157.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2529146/pexels-photo-2529146.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.583518034646312,
+    "reviewCount": 1098,
+    "isAvailable": true
+  },
+  {
+    "id": "p30",
+    "title": "HP Spectre x360 (Variant 3)",
+    "description": "Convertible laptop with OLED display and pen support",
+    "price": 64569,
+    "discountedPrice": 52301,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1229861/pexels-photo-1229861.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3815750/pexels-photo-3815750.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.343277828203036,
+    "reviewCount": 368,
+    "isAvailable": true
+  },
+  {
+    "id": "p116",
+    "title": "Smart Oven (Variant 2)",
+    "description": "Convection oven with smart features",
+    "price": 8301,
+    "discountedPrice": 7720,
+    "category": "Home & Kitchen",
+    "subcategory": "Kitchen Appliances",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6996084/pexels-photo-6996084.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6996085/pexels-photo-6996085.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.7980666784672374,
+    "reviewCount": 377,
+    "isAvailable": true
+  },
+  {
+    "id": "p49",
+    "title": "Adidas Ultraboost",
+    "description": "Premium running shoes with Boost technology",
+    "price": 16264,
+    "discountedPrice": 13011,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2529157/pexels-photo-2529157.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2529146/pexels-photo-2529146.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.797509079767534,
+    "reviewCount": 223,
+    "isAvailable": true
+  },
+  {
+    "id": "p37",
+    "title": "Sony 65\" Bravia XR",
+    "description": "LED TV with cognitive processor XR",
+    "price": 103223,
+    "discountedPrice": 91868,
+    "category": "Electronics",
+    "subcategory": "TVs",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6976094/pexels-photo-6976094.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/4009402/pexels-photo-4009402.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.540932915082119,
+    "reviewCount": 822,
+    "isAvailable": true
+  },
+  {
+    "id": "p96",
+    "title": "Espresso Machine (Variant 3)",
+    "description": "Professional espresso machine with milk frother",
+    "price": 19280,
+    "discountedPrice": 14653,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6400630/pexels-photo-6400630.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6400631/pexels-photo-6400631.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.7302196962936325,
+    "reviewCount": 807,
+    "isAvailable": true
+  },
+  {
+    "id": "p56",
+    "title": "New Balance 990v5 (Variant 2)",
+    "description": "Classic sneakers made in USA",
+    "price": 25478,
+    "discountedPrice": 20637,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/2529157/pexels-photo-2529157.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2529146/pexels-photo-2529146.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.290308882517691,
+    "reviewCount": 598,
+    "isAvailable": true
+  },
+  {
+    "id": "p131",
+    "title": "Bed Frame (Variant 2)",
+    "description": "Queen size bed frame with storage",
+    "price": 19212,
+    "discountedPrice": 14601,
+    "category": "Home & Kitchen",
+    "subcategory": "Furniture",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1866145/pexels-photo-1866145.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.309598116134391,
+    "reviewCount": 1010,
+    "isAvailable": true
+  },
+  {
+    "id": "p50",
+    "title": "Adidas Ultraboost (Variant 2)",
+    "description": "Premium running shoes with Boost technology",
+    "price": 5172,
+    "discountedPrice": 4344,
+    "category": "Fashion",
+    "subcategory": "Shoes",
+    "imageUrls": [
+      "https://images.pexels.com/photos/1464625/pexels-photo-1464625.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1464624/pexels-photo-1464624.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.470150001170737,
+    "reviewCount": 402,
+    "isAvailable": true
+  },
+  {
+    "id": "p105",
+    "title": "Coffee Pod Machine (Variant 3)",
+    "description": "Pod-based coffee maker for convenience",
+    "price": 13265,
+    "discountedPrice": 10214,
+    "category": "Home & Kitchen",
+    "subcategory": "Coffee Makers",
+    "imageUrls": [
+      "https://images.pexels.com/photos/6400721/pexels-photo-6400721.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/7658164/pexels-photo-7658164.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.796716959477915,
+    "reviewCount": 433,
+    "isAvailable": true
+  },
+  {
+    "id": "p1",
+    "title": "iPhone 14 Pro",
+    "description": "Latest iPhone with A16 chip, ProMotion display, and advanced camera system",
+    "price": 172146,
+    "discountedPrice": 163539,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "imageUrls": [
+      "https://images.pexels.com/photos/13911479/pexels-photo-13911479.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/13911472/pexels-photo-13911472.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "rating": 4.051505119775453,
+    "reviewCount": 292,
+    "isAvailable": true
+  }
+]

@@ -1,0 +1,320 @@
+import 'package:carousel_slider/carousel_slider.dart';
+import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+
+import '../../core/constants/colors.dart';
+import '../../core/constants/strings.dart';
+import '../../core/utils/formatters.dart';
+import '../../data/models/product_model.dart';
+import '../../data/models/review_model.dart';
+import '../../data/providers/cart_provider.dart';
+import '../../data/providers/product_provider.dart';
+import '../../data/providers/review_provider.dart';
+import '../../data/providers/wishlist_provider.dart';
+import '../widgets/cart_item_card.dart';
+import '../widgets/custom_buttons.dart';
+import '../widgets/error_message.dart';
+import '../widgets/loading_indicator.dart';
+import '../widgets/review_card.dart';
+
+class ProductDetailsScreen extends StatefulWidget {
+  final String productId;
+
+  const ProductDetailsScreen({super.key, required this.productId});
+
+  @override
+  State<ProductDetailsScreen> createState() => _ProductDetailsScreenState();
+}
+
+class _ProductDetailsScreenState extends State<ProductDetailsScreen> {
+  int _currentImageIndex = 0;
+  ProductModel? _product;
+  Future<void> _loadProduct() async {
+    final productProvider = Provider.of<ProductProvider>(context, listen: false);
+    _product = await productProvider.getProductById(widget.productId);
+    if (mounted) {
+      setState(() {});
+    }
+  }
+  int _reviewRating = 5;
+  final _reviewCommentController = TextEditingController();
+
+  @override
+  void initState() {
+    super.initState();
+    // Load the product details and reviews when the screen initializes.
+    _loadProduct();
+    final reviewProvider = Provider.of<ReviewProvider>(context, listen: false);
+    reviewProvider.fetchReviews(widget.productId);
+  }
+
+  @override
+  void dispose() {
+    _reviewCommentController.dispose();
+    super.dispose();
+  }
+
+  void _onAddToCartPressed() {
+    final cartProvider = Provider.of<CartProvider>(context, listen: false);
+    cartProvider.addItem(
+      CartItemCard.createCartItemFromProduct(_product!),
+    );
+
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(content: Text('Added to cart')),
+    );
+  }
+
+  void _toggleWishlist(ProductModel product, WishlistProvider wishlistProvider) {
+    wishlistProvider.toggleWishlist(product.id);
+
+    final message = wishlistProvider.isInWishlist(product.id)
+        ? 'Added to wishlist'
+        : 'Removed from wishlist';
+
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(message)),
+    );
+  }
+
+  void _submitReview() async {
+    final reviewProvider = Provider.of<ReviewProvider>(context, listen: false);
+    final authProvider = Provider.of(context, listen: false);
+
+    final comment = _reviewCommentController.text.trim();
+    if (comment.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Please enter a comment')),
+      );
+      return;
+    }
+
+    final review = ReviewModel(
+      reviewId: DateTime.now().millisecondsSinceEpoch.toString(),
+      userId: authProvider.user?.id ?? 'anonymous',
+      productId: widget.productId,
+      rating: _reviewRating,
+      comment: comment,
+      reviewDate: DateTime.now(),
+    );
+
+    await reviewProvider.postReview(review);
+    _reviewCommentController.clear();
+
+    if (!mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(content: Text('Review submitted')),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final productProvider = Provider.of<ProductProvider>(context);
+    final wishlistProvider = Provider.of<WishlistProvider>(context);
+    final reviewProvider = Provider.of<ReviewProvider>(context);
+
+    final product = productProvider.getProductById(widget.productId);
+    if (product == null) {
+      return Scaffold(
+        appBar: AppBar(title: const Text(AppStrings.productDetails)),
+        body: const Center(child: Text('Product not found')),
+      );
+    }
+
+    final isInWishlist = wishlistProvider.isInWishlist(product.id);
+
+    return Scaffold(
+      appBar: AppBar(title: Text(product.title)),
+      body: SingleChildScrollView(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            _buildImageCarousel(product),
+            Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(product.title,
+                      style: const TextStyle(
+                          fontSize: 22, fontWeight: FontWeight.bold)),
+                  const SizedBox(height: 8),
+                  Row(
+                    children: [
+                      Text(
+                        Formatters.formatCurrency(product.discountedPrice),
+                        style: const TextStyle(
+                            fontSize: 20,
+                            fontWeight: FontWeight.bold,
+                            color: AppColors.primary),
+                      ),
+                      const SizedBox(width: 8),
+                      if (product.discountedPrice < product.price)
+                        Text(
+                          Formatters.formatCurrency(product.price),
+                          style: const TextStyle(
+                            fontSize: 16,
+                            color: AppColors.textSecondary,
+                            decoration: TextDecoration.lineThrough,
+                          ),
+                        ),
+                      const SizedBox(width: 12),
+                      _buildRatingStars(product.rating),
+                      const SizedBox(width: 8),
+                      Text('(${product.reviewCount})'),
+                    ],
+                  ),
+                  const SizedBox(height: 12),
+                  Text(
+                    AppStrings.description,
+                    style: const TextStyle(
+                        fontWeight: FontWeight.w600, fontSize: 16),
+                  ),
+                  const SizedBox(height: 6),
+                  Text(product.description),
+                  const SizedBox(height: 24),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: CustomElevatedButton(
+                          text: AppStrings.addToCart,
+                          onPressed: _product?.isAvailable == true ? _onAddToCartPressed : null,
+                        ),
+                      ),
+                      const SizedBox(width: 12),
+                      IconButton(
+                        icon: Icon(
+                          isInWishlist ? Icons.favorite : Icons.favorite_border,
+                          color: AppColors.secondary,
+                          size: 32,
+                        ),
+                        onPressed: () => _toggleWishlist(product, wishlistProvider),
+                        tooltip: isInWishlist
+                            ? 'Remove from wishlist'
+                            : 'Add to wishlist',
+                      )
+                    ],
+                  ),
+                  const SizedBox(height: 24),
+                  _buildReviewsSection(product, reviewProvider),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildImageCarousel(ProductModel product) {
+    return CarouselSlider.builder(
+      itemCount: product.imageUrls.length,
+      itemBuilder: (context, index, realIndex) {
+        return Image.network(
+          product.imageUrls[index],
+          fit: BoxFit.cover,
+          width: double.infinity,
+          loadingBuilder: (context, child, progress) {
+            if (progress == null) return child;
+            return const Center(child: CircularProgressIndicator());
+          },
+          errorBuilder: (context, error, stackTrace) {
+            return const Icon(Icons.broken_image, size: 100);
+          },
+        );
+      },
+      options: CarouselOptions(
+        height: 300,
+        viewportFraction: 1,
+        onPageChanged: (index, reason) {
+          setState(() {
+            _currentImageIndex = index;
+          });
+        },
+      ),
+    );
+  }
+
+  Widget _buildRatingStars(double rating) {
+    final fullStars = rating.floor();
+    final halfStar = rating - fullStars >= 0.5;
+    final totalStars = 5;
+
+    List<Widget> stars = [];
+    for (int i = 0; i < fullStars; i++) {
+      stars.add(const Icon(Icons.star, color: AppColors.accent, size: 20));
+    }
+    if (halfStar) {
+      stars.add(const Icon(Icons.star_half, color: AppColors.accent, size: 20));
+    }
+    while (stars.length < totalStars) {
+      stars.add(const Icon(Icons.star_border, color: AppColors.accent, size: 20));
+    }
+    return Row(children: stars);
+  }
+
+  Widget _buildReviewsSection(ProductModel product, ReviewProvider reviewProvider) {
+    final reviews = reviewProvider.getReviewsForProduct(product.id);
+    final isLoading = reviewProvider.isLoading;
+    final error = reviewProvider.error;
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(AppStrings.reviews,
+            style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 18)),
+        const SizedBox(height: 12),
+        if (isLoading)
+          const Center(child: LoadingIndicator())
+        else if (error != null)
+          ErrorMessage(message: error, onRetry: () => reviewProvider.fetchReviews(product.id))
+        else if (reviews.isEmpty)
+          const Text('No reviews yet. Be the first to review!')
+        else
+          ListView.separated(
+            shrinkWrap: true,
+            physics: const NeverScrollableScrollPhysics(),
+            itemCount: reviews.length,
+            separatorBuilder: (context, index) => const Divider(),
+            itemBuilder: (context, index) {
+              final review = reviews[index];
+              return ReviewCard(review: review);
+            },
+          ),
+        const SizedBox(height: 24),
+        Text('Write a Review',
+            style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 18)),
+        const SizedBox(height: 12),
+        Row(
+          children: List.generate(
+            5,
+            (index) => IconButton(
+              icon: Icon(
+                index < _reviewRating ? Icons.star : Icons.star_border,
+                color: AppColors.accent,
+              ),
+              onPressed: () {
+                setState(() {
+                  _reviewRating = index + 1;
+                });
+              },
+            ),
+          ),
+        ),
+        TextField(
+          controller: _reviewCommentController,
+          maxLines: 3,
+          decoration: const InputDecoration(
+            border: OutlineInputBorder(),
+            hintText: 'Write your review here',
+          ),
+        ),
+        const SizedBox(height: 12),
+        CustomElevatedButton(
+          text: 'Submit Review',
+          onPressed: _submitReview,
+        ),
+      ],
+    );
+  }
+}

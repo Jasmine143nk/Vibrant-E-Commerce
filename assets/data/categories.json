@@ -1,0 +1,27 @@
+[
+  {
+    "id": "c1",
+    "name": "Electronics",
+    "iconUrl": "https://www.svgrepo.com/show/30329/electronics.svg"
+  },
+  {
+    "id": "c2",
+    "name": "Fashion",
+    "iconUrl": "https://www.svgrepo.com/show/183607/t-shirt.svg"
+  },
+  {
+    "id": "c3",
+    "name": "Home & Kitchen",
+    "iconUrl": "https://www.svgrepo.com/show/30982/kitchen.svg"
+  },
+  {
+    "id": "c4",
+    "name": "Beauty & Personal Care",
+    "iconUrl": "https://www.svgrepo.com/show/13647/cosmetics.svg"
+  },
+  {
+    "id": "c5",
+    "name": "Sports & Outdoors",
+    "iconUrl": "https://www.svgrepo.com/show/28038/sport.svg"
+  }
+]
